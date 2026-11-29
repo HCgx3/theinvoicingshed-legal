@@ -14,11 +14,11 @@ It is a plain static site (no build step). It is hosted on Cloudflare Pages at h
 - `captcha.html` + `captcha.js` Cloudflare Turnstile page used by the app at sign-in. Keep the path unchanged.
 - `404.html` not-found page
 - `_headers` security headers for Cloudflare Pages
-- `_redirects` keeps design notes off the live site
+- `.assetsignore` keeps design notes off the live site
 
 Shared look lives in `style.css` (home page extras in `home.css`). The design follows British road signs: see `DESIGN.md`. Fonts (Overpass) and images live in `assets/`.
 
-`PRODUCT.md`, `DESIGN.md` and `.impeccable/` are design notes for developers. `_redirects` stops Cloudflare Pages serving them.
+`PRODUCT.md`, `DESIGN.md` and `.impeccable/` are design notes for developers. `.assetsignore` stops Cloudflare uploading them to the website.
 
 ## Cloudflare Pages setup
 
