@@ -261,10 +261,7 @@ The core container. Blue, green, yellow or white plate, 14px radius, inset keyli
 Arrow, destination, optional distance, separated by 2px rules (white at 85% on colour, ink on white). Each row is one link. On hover the destination underlines and the arrow nudges 3px in its own direction (260ms).
 
 ### Route rows and patches
-Rows on a route sign: a bold title, a short line, and a route-number patch naming the app tab. Patches are yellow with ink text, or outlined white (2px inset) when they sit on a coloured sign.
-
-### Chips (overdue tag)
-- **Style:** Warning Red with white 700 text, 4px radius, inline with body text.
+Rows on a route sign: a bold title, a short line, and a route-number patch naming the app tab. Patches are yellow with ink text, or outlined white (2px inset) when they sit on a coloured sign. The overdue tag is Warning Red with white 700 text, 4px radius, inline with body text.
 
 ### Cards / Containers (white plates)
 - **Corner Style:** 12px (FAQ, summary at 14px), captions 8px.
@@ -276,10 +273,7 @@ Rows on a route sign: a bold title, a short line, and a route-number patch namin
 A native disclosure styled as a small white local sign. A drawn plus mark (two 3px bars) turns into a minus when open; no glyph icon.
 
 ### Navigation
-Motorway Blue header bar, at least 64px tall, logo (34px icon with 2px white keyline) and 800-weight name on the left. Links are white 600; hover shows a translucent white 3px underline, the current page a yellow 3px underline. Wraps on small screens. Footer is the dark Hard Shoulder band with white links.
-
-### Focus
-3px yellow outline at 3px offset with a 6px ink halo, so focus reads on every sign colour.
+Motorway Blue header bar, at least 64px tall, logo (34px icon with 2px white keyline) and 800-weight name on the left. Links are white 600; hover shows a translucent white 3px underline, the current page a yellow 3px underline. Wraps on small screens. Footer is the dark Hard Shoulder band with white links. Focus everywhere is a 3px yellow outline at 3px offset with a 6px ink halo, so it reads on every sign colour.
 
 ### Countdown post (signature)
 A 46px by 120px white post with skewed blue bars counting 3, 2, 1 beside each setup step.
