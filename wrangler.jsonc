@@ -1,0 +1,12 @@
+// Cloudflare Workers settings for theinvoicingshed.co.uk.
+// The site is plain files served as static assets; there is no Worker code.
+{
+  "name": "theinvoicingshed-legal",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./",
+    "not_found_handling": "404-page"
+  },
+  // Needed so Cloudflare can build a preview for each pull request.
+  "previews": {}
+}

@@ -4,3 +4,7 @@ DESIGN.md
 README.md
 .impeccable
 .gitignore
+wrangler.jsonc
+.assetsignore
+.git
+.nojekyll
