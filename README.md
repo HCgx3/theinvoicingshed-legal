@@ -1,9 +1,25 @@
-# The Invoicing Shed policy pages
+# The Invoicing Shed website
 
-Public privacy policy, terms of use and account deletion page for the Invoicing Shed app, served by GitHub Pages:
+The public website for The Invoicing Shed app: landing page, FAQ, contact, privacy policy, terms, account deletion, the email-confirmed page and the sign-in CAPTCHA page.
 
-- https://hcgx3.github.io/theinvoicingshed-legal/privacy.html
-- https://hcgx3.github.io/theinvoicingshed-legal/terms.html
-- https://hcgx3.github.io/theinvoicingshed-legal/delete-account.html
+It is a plain static site (no build step). It is hosted on Cloudflare Pages at https://theinvoicingshed.co.uk. GitHub Pages (https://hcgx3.github.io/theinvoicingshed-legal) stays live during the move.
 
-The source copy lives in the private The Invoicing Shed repo under `website/`. Edit it there, then copy the files here.
+## Pages
+
+- `index.html` landing page
+- `faq.html` frequently asked questions
+- `contact.html` support contact
+- `privacy.html`, `terms.html`, `delete-account.html` policy pages
+- `confirmed.html` shown after a user confirms their email (Supabase Site URL)
+- `captcha.html` + `captcha.js` Cloudflare Turnstile page used by the app at sign-in. Keep the path unchanged.
+- `404.html` not-found page
+- `_headers` security headers for Cloudflare Pages
+
+Shared look lives in `style.css`. Images live in `assets/`.
+
+## Cloudflare Pages setup
+
+1. Cloudflare dashboard > Workers & Pages > Create > Pages > Connect to Git, pick this repo.
+2. Production branch `main`. Framework preset None. Build command empty. Output directory `/`.
+3. Custom domains > add `theinvoicingshed.co.uk` (and `www.theinvoicingshed.co.uk`).
+4. Turnstile > the app's widget > Hostnames > add `theinvoicingshed.co.uk`.
