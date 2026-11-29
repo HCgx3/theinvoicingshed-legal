@@ -1,0 +1,10 @@
+# Files in the repo that should not be uploaded to the website.
+PRODUCT.md
+DESIGN.md
+README.md
+.impeccable
+.gitignore
+wrangler.jsonc
+.assetsignore
+.git
+.nojekyll

@@ -1,0 +1,391 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-29T00:00:00Z",
+  "title": "Design System: The Invoicing Shed",
+  "extensions": {
+    "colorMeta": {
+      "motorway": {
+        "role": "primary",
+        "displayName": "Motorway Blue",
+        "canonical": "#0b4ea2",
+        "tonalRamp": [
+          "#000925",
+          "#03224d",
+          "#133e79",
+          "#265ca8",
+          "#4780d2",
+          "#77a6eb",
+          "#a7cdff",
+          "#d5f1ff"
+        ]
+      },
+      "motorway-deep": {
+        "role": "primary",
+        "displayName": "Motorway Deep"
+      },
+      "route": {
+        "role": "secondary",
+        "displayName": "Primary Route Green",
+        "canonical": "#00703c",
+        "tonalRamp": [
+          "#001103",
+          "#002d13",
+          "#074d29",
+          "#1b6f40",
+          "#429361",
+          "#76b68b",
+          "#a8d8b6",
+          "#d5f9df"
+        ]
+      },
+      "route-deep": {
+        "role": "secondary",
+        "displayName": "Route Deep"
+      },
+      "works": {
+        "role": "tertiary",
+        "displayName": "Temporary Sign Yellow",
+        "canonical": "#ffd200",
+        "tonalRamp": [
+          "#160800",
+          "#352000",
+          "#583a00",
+          "#7d5700",
+          "#a27b00",
+          "#c2a22a",
+          "#e2c979",
+          "#ffeeb5"
+        ]
+      },
+      "warn": {
+        "role": "tertiary",
+        "displayName": "Warning Red",
+        "canonical": "#c8102e",
+        "tonalRamp": [
+          "#250000",
+          "#4f0005",
+          "#7d0015",
+          "#ae0f28",
+          "#db3f48",
+          "#f77877",
+          "#ffaba7",
+          "#ffd8d4"
+        ]
+      },
+      "plate": {
+        "role": "neutral",
+        "displayName": "Plate White"
+      },
+      "plate-ink": {
+        "role": "neutral",
+        "displayName": "Plate Ink",
+        "canonical": "#111418",
+        "tonalRamp": [
+          "#090b0f",
+          "#212429",
+          "#3c4045",
+          "#5a5e63",
+          "#7d8186",
+          "#a1a5ab",
+          "#c7cbd1",
+          "#eaeff5"
+        ]
+      },
+      "plate-muted": {
+        "role": "neutral",
+        "displayName": "Plate Muted"
+      },
+      "lead-on-blue": {
+        "role": "neutral",
+        "displayName": "Lead on Blue"
+      },
+      "ground": {
+        "role": "neutral",
+        "displayName": "Verge",
+        "canonical": "#eef0ee",
+        "tonalRamp": [
+          "#0a0c0a",
+          "#232423",
+          "#3f403f",
+          "#5c5e5c",
+          "#7f817f",
+          "#a3a5a3",
+          "#c9cbc9",
+          "#edefed"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Surface"
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink"
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted"
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Line"
+      },
+      "link": {
+        "role": "neutral",
+        "displayName": "Link"
+      },
+      "verge": {
+        "role": "neutral",
+        "displayName": "Hard Shoulder"
+      },
+      "verge-text": {
+        "role": "neutral",
+        "displayName": "Verge Text"
+      },
+      "bezel": {
+        "role": "neutral",
+        "displayName": "Bezel"
+      },
+      "ground-dark": {
+        "role": "neutral",
+        "displayName": "Verge (dark)"
+      },
+      "surface-dark": {
+        "role": "neutral",
+        "displayName": "Surface (dark)"
+      },
+      "ink-dark": {
+        "role": "neutral",
+        "displayName": "Ink (dark)"
+      },
+      "muted-dark": {
+        "role": "neutral",
+        "displayName": "Muted (dark)"
+      },
+      "line-dark": {
+        "role": "neutral",
+        "displayName": "Line (dark)"
+      },
+      "link-dark": {
+        "role": "neutral",
+        "displayName": "Link (dark)"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero headline on the blue sign only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Home section headings."
+      },
+      "headline-doc": {
+        "displayName": "Headline Doc",
+        "purpose": "Page h1 on text pages."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Route sign headings."
+      },
+      "destination": {
+        "displayName": "Destination",
+        "purpose": "Arrowed destination rows."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "All running text, tabular numerals."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Route-number patches and caption plates."
+      }
+    },
+    "shadows": [
+      {
+        "name": "phone-lift",
+        "value": "0 14px 34px rgba(17, 22, 29, 0.18)",
+        "purpose": "Under screenshot frames in the showcase."
+      },
+      {
+        "name": "phone-rise",
+        "value": "0 -4px 30px rgba(0, 0, 0, 0.25)",
+        "purpose": "Under the hero phone rising from the sign."
+      },
+      {
+        "name": "focus-halo",
+        "value": "outline: 3px solid #ffd200; outline-offset: 3px; box-shadow: 0 0 0 6px #111418",
+        "purpose": "Focus ring on every interactive element."
+      },
+      {
+        "name": "sign-keyline",
+        "value": "outline: 3px solid #fff; outline-offset: -10px",
+        "purpose": "Inset keyline on every sign panel; black on yellow and white signs."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "All state transitions."
+      },
+      {
+        "name": "duration-state",
+        "value": "160ms",
+        "purpose": "Button fill and colour swaps."
+      },
+      {
+        "name": "duration-nudge",
+        "value": "260ms",
+        "purpose": "Destination arrow nudge on hover."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation: none; transition: none",
+        "purpose": "Under prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "plates-two-up",
+        "value": "900px"
+      },
+      {
+        "name": "single-column",
+        "value": "820px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main action on page and in text pages.",
+      "html": "<a class=\"ds-btn\" href=\"#\">Email us<svg class=\"ds-arrow\" viewBox=\"0 0 24 24\" style=\"transform:rotate(90deg)\" aria-hidden=\"true\"><path d=\"M12 1 22.5 12.2h-6.6V23H8.1V12.2H1.5z\" fill=\"currentColor\"/></svg></a>",
+      "css": ".ds-btn{font-family:\"Overpass\",-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Arial,sans-serif;display:inline-flex;align-items:center;gap:10px;background:#0b4ea2;color:#fff;padding:13px 22px 11px;border-radius:10px;font-weight:800;font-size:17px;text-decoration:none;box-shadow:inset 0 0 0 3px #0b4ea2;transition:background-color 160ms cubic-bezier(0.16, 1, 0.3, 1),color 160ms cubic-bezier(0.16, 1, 0.3, 1)}.ds-btn:hover{background:#fff;color:#0b4ea2}.ds-btn:active{background:#083c7d;color:#fff}.ds-btn:focus-visible{outline:3px solid #ffd200;outline-offset:3px;box-shadow:0 0 0 6px #111418}.ds-arrow{width:.9em;height:.9em}"
+    },
+    {
+      "name": "Button on Yellow Sign",
+      "kind": "button",
+      "refersTo": "button-on-works",
+      "description": "Action inside the yellow temporary sign.",
+      "html": "<div style=\"background:#ffd200;padding:16px;border-radius:14px\"><a class=\"ds-btn-works\" href=\"#\">Tell me when it's out<svg class=\"ds-arrow\" viewBox=\"0 0 24 24\" style=\"transform:rotate(90deg)\" aria-hidden=\"true\"><path d=\"M12 1 22.5 12.2h-6.6V23H8.1V12.2H1.5z\" fill=\"currentColor\"/></svg></a></div>",
+      "css": ".ds-btn-works{font-family:\"Overpass\",-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Arial,sans-serif;display:inline-flex;align-items:center;gap:10px;background:#111418;color:#ffd200;padding:13px 22px 11px;border-radius:10px;font-weight:800;text-decoration:none;box-shadow:inset 0 0 0 3px #111418;transition:background-color 160ms cubic-bezier(0.16, 1, 0.3, 1),color 160ms cubic-bezier(0.16, 1, 0.3, 1)}.ds-btn-works:hover{background:#ffd200;color:#111418}.ds-btn-works:focus-visible{outline:3px solid #ffd200;outline-offset:3px;box-shadow:0 0 0 6px #111418}.ds-arrow{width:.9em;height:.9em}"
+    },
+    {
+      "name": "Sign Panel with Destinations",
+      "kind": "custom",
+      "refersTo": "sign-blue",
+      "description": "Blue sign with inset keyline and arrowed destination rows; the core container.",
+      "html": "<div class=\"ds-sign\"><ul class=\"ds-dest\"><li><a href=\"#\"><svg class=\"ds-a\" viewBox=\"0 0 24 24\"><path d=\"M12 1 22.5 12.2h-6.6V23H8.1V12.2H1.5z\"/></svg><span class=\"ds-to\">Send an invoice</span><span class=\"ds-dist\">1 min</span></a></li><li><a href=\"#\"><svg class=\"ds-a\" viewBox=\"0 0 24 24\" style=\"transform:rotate(90deg)\"><path d=\"M12 1 22.5 12.2h-6.6V23H8.1V12.2H1.5z\"/></svg><span class=\"ds-to\">See who owes you</span><span class=\"ds-dist\">Home tab</span></a></li></ul></div>",
+      "css": ".ds-sign{font-family:\"Overpass\",-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Arial,sans-serif;background:#0b4ea2;color:#fff;border-radius:14px;outline:3px solid #fff;outline-offset:-10px;padding:32px}.ds-dest{list-style:none;margin:0;padding:0;border-top:2px solid rgba(255,255,255,.85)}.ds-dest li{border-bottom:2px solid rgba(255,255,255,.85)}.ds-dest a{display:flex;align-items:center;gap:16px;padding:12px 4px 10px;color:inherit;text-decoration:none;font-weight:800;font-size:1.4rem;line-height:1.15}.ds-a{width:1.3em;height:1.3em;fill:currentColor;flex:none;transition:translate 260ms cubic-bezier(0.16, 1, 0.3, 1)}.ds-to{flex:1}.ds-dist{font-weight:600;font-size:.72em;opacity:.9}.ds-dest a:hover .ds-to{text-decoration:underline;text-underline-offset:.2em}.ds-dest a:hover .ds-a{translate:0 -3px}.ds-dest a:focus-visible{outline:3px solid #ffd200;outline-offset:3px;box-shadow:0 0 0 6px #111418;border-radius:4px}"
+    },
+    {
+      "name": "Route Row with Patch",
+      "kind": "custom",
+      "refersTo": "sign-green",
+      "description": "Green route sign row: title, line, outlined route-number patch.",
+      "html": "<div class=\"ds-route\"><h3>Get paid</h3><div class=\"ds-row\"><div><strong>Know who owes you</strong><span>Home shows what is <em class=\"ds-overdue\">overdue</em>.</span></div><span class=\"ds-patch\">Home</span></div></div>",
+      "css": ".ds-route{font-family:\"Overpass\",-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Arial,sans-serif;background:#00703c;color:#fff;border-radius:14px;outline:3px solid #fff;outline-offset:-10px;padding:30px 32px 24px}.ds-route h3{font-size:1.7rem;font-weight:800;margin:0 0 10px}.ds-row{display:flex;gap:16px;justify-content:space-between;align-items:flex-start;padding:14px 0 12px;border-top:2px solid rgba(255,255,255,.8)}.ds-row strong{display:block;font-size:1.15rem;font-weight:800}.ds-row span:not(.ds-patch){display:block;color:rgba(255,255,255,.92)}.ds-patch{font-weight:800;font-size:.82rem;line-height:1;padding:6px 8px 4px;border-radius:4px;box-shadow:inset 0 0 0 2px #fff;white-space:nowrap}.ds-overdue{font-style:normal;background:#c8102e;color:#fff;padding:0 6px;border-radius:4px;font-weight:700}"
+    },
+    {
+      "name": "Patch",
+      "kind": "chip",
+      "refersTo": "patch",
+      "description": "Yellow route-number patch naming an app tab.",
+      "html": "<span class=\"ds-patch-y\">Invoices</span>",
+      "css": ".ds-patch-y{font-family:\"Overpass\",-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Arial,sans-serif;display:inline-block;background:#ffd200;color:#111418;font-weight:800;font-size:.82rem;line-height:1;padding:6px 8px 4px;border-radius:4px}"
+    },
+    {
+      "name": "FAQ Plate",
+      "kind": "card",
+      "refersTo": "faq-plate",
+      "description": "Disclosure styled as a white local sign with a drawn plus/minus.",
+      "html": "<details class=\"ds-faq\"><summary>Do I need an account?</summary><p>No. The app works fully on your phone without one.</p></details>",
+      "css": ".ds-faq{font-family:\"Overpass\",-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Arial,sans-serif;background:#fff;color:#111418;border:3px solid #111418;border-radius:12px;padding:14px 18px 12px}.ds-faq summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}.ds-faq summary::-webkit-details-marker{display:none}.ds-faq summary::after{content:'';flex:none;width:16px;height:16px;margin-top:4px;background:linear-gradient(currentColor,currentColor) center/16px 3px no-repeat,linear-gradient(currentColor,currentColor) center/3px 16px no-repeat}.ds-faq[open] summary::after{background-size:16px 3px,0 0}.ds-faq summary:focus-visible{outline:3px solid #ffd200;outline-offset:3px;box-shadow:0 0 0 6px #111418;border-radius:4px}.ds-faq p{margin:8px 0 0}"
+    },
+    {
+      "name": "Site Navigation",
+      "kind": "nav",
+      "refersTo": "site-header",
+      "description": "Motorway blue header; yellow underline marks the current page.",
+      "html": "<header class=\"ds-nav\"><a class=\"ds-logo\" href=\"#\">The Invoicing Shed</a><nav><a href=\"#\" aria-current=\"page\">Home</a><a href=\"#\">FAQ</a><a href=\"#\">Contact</a></nav></header>",
+      "css": ".ds-nav{font-family:\"Overpass\",-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Arial,sans-serif;background:#0b4ea2;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:12px 20px;min-height:64px;padding:8px 20px;flex-wrap:wrap}.ds-logo{color:#fff;text-decoration:none;font-weight:800;font-size:1.08rem}.ds-nav nav{display:flex;gap:4px 18px;flex-wrap:wrap}.ds-nav nav a{color:#fff;text-decoration:none;font-weight:600;padding:4px 0;border-bottom:3px solid transparent}.ds-nav nav a:hover{border-bottom-color:rgba(255,255,255,.55)}.ds-nav nav a[aria-current=page]{border-bottom-color:#ffd200}.ds-nav a:focus-visible{outline:3px solid #ffd200;outline-offset:3px;box-shadow:0 0 0 6px #111418;border-radius:4px}"
+    },
+    {
+      "name": "Countdown Post",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "White marker post with skewed blue bars counting down setup steps.",
+      "html": "<span class=\"ds-post\"><i></i><i></i><i></i></span>",
+      "css": ".ds-post{display:inline-flex;flex-direction:column;justify-content:center;gap:10px;width:46px;height:120px;background:#fff;border:3px solid #111418;border-radius:6px;padding:0 5px}.ds-post i{display:block;height:14px;background:#0b4ea2;transform:skewY(-28deg)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Junction",
+    "overview": "The site is a set of British road signs pointed at getting paid. Each block of content is a sign panel: a flat coloured plate with rounded corners and an inset white keyline, lettered in one highway face. The colours mean what they mean on the road: blue for the main route (the app and making invoices), green for the primary route to getting paid, yellow for temporary notices such as \"Coming soon\", red only for overdue money, and white local signs for help and plain facts. A visitor should read the page the way a driver reads a junction: at speed, by colour first, words second.\n\nDensity is low and the type is big. Content is written as sign rows (an arrow, a destination, a distance) rather than marketing cards. Proof is the real app in a phone frame, never illustration. The world replaced an older generic navy and amber look; nothing from that look carries over.\n\nThe display face is Overpass, an open stand-in for UK Transport lettering. Tracking stays at 0 on headings, as on real signs.",
+    "keyCharacteristics": [
+      "Flat coloured sign plates with a 3px inset keyline, 10px in from a 14px rounded edge.",
+      "Colour carries meaning; it is never decoration.",
+      "One face, Overpass, hierarchy by size and weight only.",
+      "One drawn SVG arrow, rotated for every direction.",
+      "Sign colours stay fixed in dark mode; only the page around them changes.",
+      "Content as rows on a sign, separated by 2px white rules."
+    ],
+    "rules": [
+      {
+        "name": "The Colour Is Law Rule",
+        "body": "Every sign colour keeps its road meaning. Blue is the app's main route, green is getting paid, yellow is temporary or coming soon, white is local help. A colour is never picked because it looks nice in a spot.",
+        "section": "colors"
+      },
+      {
+        "name": "The Red Means Overdue Rule",
+        "body": "Warning red marks overdue money or a genuine warning, and nothing else. It never fills a panel or a button.",
+        "section": "colors"
+      },
+      {
+        "name": "The Signs Don't Change at Night Rule",
+        "body": "Sign plates (motorway, route, works, warn, plate, plate-ink) keep their values in dark mode. Only ground, surface, ink, muted, line and link flip. A white local sign stays white on a dark page.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Face Rule",
+        "body": "Overpass is the only typeface. Do not add a serif, a mono or a second sans.",
+        "section": "typography"
+      },
+      {
+        "name": "The Zero Tracking Rule",
+        "body": "Headings, labels and patches use letter-spacing 0 and mixed case, as road signs do. No uppercase tracked labels.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Sign Rule",
+        "body": "Sign panels, plates, buttons and patches never carry a drop shadow. Only phone screenshots do.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Inset Keyline Rule",
+        "body": "A coloured panel that is a sign carries the inset keyline. A panel without it is not a sign and should not borrow sign colours.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "**Do** put every content block on a sign plate with the inset keyline (3px at 10px inset, 14px radius).",
+      "**Do** choose a sign colour by meaning: blue for the app and invoicing, green for getting paid, yellow for temporary notices, white for help and facts.",
+      "**Do** write features as sign rows with arrows and patches, separated by 2px rules.",
+      "**Do** use only the one drawn SVG arrow, rotated, for direction.",
+      "**Do** show the real app in a phone bezel, labelled as sample data.",
+      "**Do** keep Overpass at letter-spacing 0, mixed case, hierarchy by size and weight.",
+      "**Do** keep sign colours unchanged in dark mode."
+    ],
+    "donts": [
+      "**Don't** use Warning Red for anything except overdue money or a real warning.",
+      "**Don't** lay features out as a grid of floating cards; they are rows on a sign.",
+      "**Don't** add drop shadows to signs, plates or buttons.",
+      "**Don't** add a second typeface, uppercase tracked labels or small eyebrow text above headings.",
+      "**Don't** use emoji or icon-font glyphs; drawn SVG only.",
+      "**Don't** use gradients or tinted glass on sign plates; plates are flat colour."
+    ]
+  }
+}
