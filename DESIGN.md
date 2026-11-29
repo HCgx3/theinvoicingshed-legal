@@ -157,7 +157,7 @@ The site is a set of British road signs pointed at getting paid. Each block of c
 
 Density is low and the type is big. Content is written as sign rows (an arrow, a destination, a distance) rather than marketing cards. Proof is the real app in a phone frame, never illustration. The world replaced an older generic navy and amber look; nothing from that look carries over.
 
-The display face is Overpass, an open stand-in for UK Transport lettering. Tracking stays at 0 on headings, as on real signs.
+The display face is Overpass, an open stand-in for UK Transport lettering; the owner chose to keep it (29 Nov 2026) rather than license Transport. Tracking stays at 0 on headings, as on real signs.
 
 **Key Characteristics:**
 - Flat coloured sign plates with a 3px inset keyline, 10px in from a 14px rounded edge.
