@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /captcha
+Disallow: /confirmed
+
+Sitemap: https://theinvoicingshed.co.uk/sitemap.xml
