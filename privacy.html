@@ -29,7 +29,7 @@
 <main class="doc">
 
   <h1>Privacy policy</h1>
-  <p class="updated">Last updated: 27 November 2026</p>
+  <p class="updated">Last updated: 4 December 2026</p>
 
   <p>This policy explains what information the Invoicing Shed app uses, where it is kept, and the choices you have. It is written in plain English.</p>
   <p>The Invoicing Shed ("we", "us") publishes the Invoicing Shed app. For the data in your Invoicing Shed account, we are the "controller" under UK data protection law. If you have a question, email <a href="mailto:theinvoicingshed@gmail.com">theinvoicingshed@gmail.com</a>.</p>
@@ -40,6 +40,7 @@
       <li>Your invoices, customers, items and business details are stored <strong>on your phone</strong>.</li>
       <li>An account is <strong>optional</strong>. If you create one, we copy that data to our sync service, hosted in <strong>London, UK</strong>, so you can use it on more than one device.</li>
       <li>We do <strong>not</strong> use analytics, advertising or tracking. We do not sell your data.</li>
+      <li>Your first 20 invoices are free. If you then <strong>subscribe</strong>, Apple takes the payment. We never see your card or bank details. We use <strong>RevenueCat</strong> to check whether your subscription is active.</li>
       <li>The app only asks for your photo library, and only when you choose a logo.</li>
       <li>You can delete your account and all synced data from inside the app at any time.</li>
     </ul>
@@ -86,9 +87,25 @@
   <h3>Signing in and out</h3>
   <p>The first time you sign in on a phone, anything you created there before signing in is added to your account. When you sign out, the app syncs your changes and then removes that account's data from the phone. The data stays in your account until you delete it.</p>
 
+  <h2>Subscriptions and payments</h2>
+  <p>Your first 20 invoices are free. After that, you need a subscription to make new invoices. You buy it through Apple's in-app purchase.</p>
+  <h3>Apple</h3>
+  <p>Apple handles the payment, under your Apple ID and <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. We never receive your card details, bank details or Apple ID password. Apple tells us only what is needed to provide your subscription, such as which plan you bought, when it started and ends, whether it renews, and your country (for prices and tax).</p>
+  <h3>RevenueCat</h3>
+  <p>The app uses <strong>RevenueCat</strong> (revenuecat.com) to check with Apple whether your subscription is active, so the app knows whether to let you make more invoices. RevenueCat acts as our data processor. It stores:</p>
+  <ul>
+    <li>a user ID: a random ID made by the app, or your account's ID if you are signed in. It is not your name or email address;</li>
+    <li>your purchase records from Apple: plan, price, currency, dates and Apple's transaction IDs;</li>
+    <li>technical details such as device type, operating system, app version, country and IP address.</li>
+  </ul>
+  <p>RevenueCat does not see your invoices, customers or business details, and we do not use it for advertising or tracking. RevenueCat is a US company, so this data is stored in the United States. The transfer is covered by RevenueCat's data processing agreement and the UK's approved safeguards for international transfers.</p>
+  <h3>Counting your free invoices</h3>
+  <p>The app counts how many invoices you have. If you have an account, our sync service also counts them and keeps a note of when your subscription ends, so the free limit works the same on every device. Deleted drafts do not count.</p>
+
   <h2>Why we use your data (legal basis)</h2>
   <ul>
     <li><strong>To provide the app and your account</strong> (sign-in, sync, backup): this is needed to perform our agreement with you.</li>
+    <li><strong>To provide your subscription</strong> (checking purchases, counting free invoices): this is needed to perform our agreement with you.</li>
     <li><strong>To keep the service secure</strong> (technical logs, abuse limits): our legitimate interest in running a safe service.</li>
   </ul>
 
@@ -108,11 +125,12 @@
   <ul>
     <li><strong>On your phone:</strong> deleting the app removes all its data from the phone. You can also delete single customers, items and draft invoices in the app.</li>
     <li><strong>In your account:</strong> in the app, go to <strong>Settings &gt; Account &amp; sync &gt; Delete account</strong> and confirm. This deletes your account, sign-in details and all synced data from our servers straight away. It cannot be undone.</li>
+    <li><strong>Subscription records:</strong> deleting your account does <strong>not</strong> cancel your subscription. Cancel it in your Apple ID settings (see <a href="terms.html#subscription">our terms</a>). To delete your purchase records held by RevenueCat, email us. Apple keeps its own records under Apple's privacy policy.</li>
     <li><strong>Without the app:</strong> see <a href="delete-account.html">Delete your account and data</a>.</li>
   </ul>
 
   <h2>How long we keep data</h2>
-  <p>We keep synced data for as long as your account exists, and delete it as soon as you delete your account. Supabase's technical logs are kept only for a short time, as set by Supabase.</p>
+  <p>We keep synced data for as long as your account exists, and delete it as soon as you delete your account. Supabase's technical logs are kept only for a short time, as set by Supabase. Purchase records at RevenueCat are kept while you have a subscription and afterwards only as long as needed for refunds, disputes and tax records, unless you ask us to delete them sooner where the law allows.</p>
 
   <h2>Children</h2>
   <p>The Invoicing Shed is a business tool for adults. It is not meant for children, and we do not knowingly collect data from anyone under 18.</p>
