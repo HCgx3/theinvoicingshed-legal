@@ -9,12 +9,6 @@
   <link rel="icon" href="assets/favicon-64.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="stylesheet" href="style.css">
-  <script>
-    // Supabase adds sign-in details after the # in this page's address.
-    // Remove them straight away so they are not kept in the browser history.
-    var failed = /error/.test(location.hash);
-    if (location.hash) history.replaceState(null, '', location.pathname);
-  </script>
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -35,16 +29,11 @@
     <p>Confirmation links only work once and for a limited time. Open The Invoicing Shed and create your account again, or sign in if you already confirmed it.</p>
     <p><a class="button" href="theinvoicingshed://settings/account">Open The Invoicing Shed</a></p>
   </div>
-  <script>
-    if (failed) {
-      document.getElementById('ok').hidden = true;
-      document.getElementById('failed').hidden = false;
-    }
-  </script>
 </main>
 <footer class="site"><div class="wrap">
   <span>&copy; 2026 The Invoicing Shed</span>
   <nav aria-label="Footer"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="delete-account.html">Delete account</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></nav>
 </div></footer>
+<script src="confirmed.js"></script>
 </body>
 </html>
