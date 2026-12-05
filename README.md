@@ -11,6 +11,7 @@ It is a plain static site (no build step). It is hosted on Cloudflare Pages at h
 - `contact.html` support contact
 - `privacy.html`, `terms.html`, `delete-account.html` policy pages
 - `confirmed.html` shown after a user confirms their email (Supabase Site URL)
+- `reset-password.html` where users choose a new password from the reset email (must be in Supabase Redirect URLs)
 - `captcha.html` + `captcha.js` Cloudflare Turnstile page used by the app at sign-in. Keep the path unchanged.
 - `404.html` not-found page
 - `_headers` security headers for Cloudflare Pages
