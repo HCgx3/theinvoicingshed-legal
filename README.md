@@ -7,6 +7,7 @@ It is a plain static site (no build step). It is hosted on Cloudflare Pages at h
 ## Pages
 
 - `index.html` landing page
+- `join.html` + `join.js` "Join the list" form (launch list and Founding Testers). Saves to the `signups` table in Supabase. Add `?src=ig` (or fb, tiktok, li...) to links in posts to see which channel brought each sign-up.
 - `faq.html` frequently asked questions
 - `contact.html` support contact
 - `privacy.html`, `terms.html`, `delete-account.html` policy pages

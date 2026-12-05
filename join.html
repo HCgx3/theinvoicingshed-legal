@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Join the list - The Invoicing Shed</title>
+  <meta name="description" content="Get an email when The Invoicing Shed launches in March, or test it early as a Founding Tester and never pay for Pro.">
+  <link rel="canonical" href="https://theinvoicingshed.co.uk/join">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="The Invoicing Shed">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="https://theinvoicingshed.co.uk/join">
+  <meta property="og:title" content="Join the list - The Invoicing Shed">
+  <meta property="og:description" content="Get an email when The Invoicing Shed launches in March, or test it early as a Founding Tester and never pay for Pro.">
+  <meta property="og:image" content="https://theinvoicingshed.co.uk/assets/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Invoicing Shed: invoices sorted, from your phone. Shown on a blue road sign next to the app's Home screen.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="join.js" defer></script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="logo" href="index.html"><img src="assets/favicon-64.png" alt="" width="34" height="34">The Invoicing Shed</a>
+  <nav class="main" aria-label="Main"><a href="index.html">Home</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></nav>
+</div></header>
+
+<main class="doc">
+  <h1>Coming March. Get in early.</h1>
+  <p class="updated">The Invoicing Shed is a simple invoicing app for UK sole traders and small businesses.</p>
+
+  <div class="summary">
+    <h2>Two ways in</h2>
+    <ul>
+      <li><strong>Launch list:</strong> one email when the app is on the App Store, plus a short update now and then.</li>
+      <li><strong>Founding Tester (iPhone):</strong> try it before launch, tell us what's wrong, and <strong>never pay for Pro</strong>. First 100 qualifying testers. <a href="#terms">How it works</a></li>
+    </ul>
+  </div>
+
+  <noscript><p class="problem">This form needs JavaScript. Email <a href="mailto:theinvoicingshed@gmail.com?subject=Add%20me%20to%20the%20list">theinvoicingshed@gmail.com</a> instead and we'll add you.</p></noscript>
+
+  <form id="join" class="reset join" novalidate>
+    <label for="name">Your name</label>
+    <input id="name" name="name" autocomplete="name" maxlength="100" required>
+
+    <label for="email">Email address</label>
+    <input id="email" name="email" type="email" autocomplete="email" maxlength="254" required>
+
+    <label for="business">Business name <span class="optional">(optional)</span></label>
+    <input id="business" name="business" autocomplete="organization" maxlength="120">
+
+    <label for="trade">Your trade</label>
+    <select id="trade" name="trade">
+      <option value="">Choose one</option>
+      <option>Electrician</option><option>Plumber or heating</option><option>Joiner or carpenter</option><option>Builder</option><option>Decorator</option><option>Roofer</option><option>Cleaner</option><option>Landscaper or gardener</option><option>Other trade</option><option>Other small business</option>
+    </select>
+
+    <fieldset>
+      <legend>Which phone do you use?</legend>
+      <label class="choice"><input type="radio" name="phone" value="iphone" required> iPhone</label>
+      <label class="choice"><input type="radio" name="phone" value="android"> Android <span class="optional">(Android comes later: you'll go on the launch list)</span></label>
+    </fieldset>
+
+    <label class="choice" id="beta-row"><input type="checkbox" id="wants_beta" name="wants_beta"> I'd like to be a Founding Tester (iPhone only)</label>
+
+    <div id="beta-more" hidden>
+      <label for="invoicing_now">How do you invoice now?</label>
+      <select id="invoicing_now" name="invoicing_now">
+        <option value="">Choose one</option>
+        <option>Paper</option><option>Word or Excel</option><option>Another app</option><option>My accountant does it</option><option>Other</option>
+      </select>
+      <label for="invoices_per_month">Roughly how many invoices a month?</label>
+      <select id="invoices_per_month" name="invoices_per_month">
+        <option value="">Choose one</option>
+        <option>1-5</option><option>6-20</option><option>21-50</option><option>50+</option>
+      </select>
+    </div>
+
+    <label class="choice consent"><input type="checkbox" id="consent" name="consent" required> Email me about The Invoicing Shed: launch news and, if I'm a tester, install links and two short surveys. I can unsubscribe any time.</label>
+
+    <p class="problem" id="problem" role="alert" hidden></p>
+    <p><button class="button" type="submit" id="send">Add me to the list</button></p>
+    <p class="small">We use your details only for this. See our <a href="privacy.html#signups">privacy policy</a>.</p>
+  </form>
+
+  <div id="done" hidden>
+    <h2>You're on the list</h2>
+    <p id="done-text">Thanks! We'll email you when the app is out.</p>
+    <p>Keep an eye on your inbox (and spam folder) for theinvoicingshed@gmail.com.</p>
+  </div>
+
+  <h2 id="terms">Founding Testers: how it works</h2>
+  <p>Founding Testers get free Pro on The Invoicing Shed for as long as the app is offered, on the account used in the beta. To qualify, by the end of the beta:</p>
+  <ol>
+    <li>Install a beta build and make at least 3 real or test invoices.</li>
+    <li>Answer the 2 short feedback surveys (week 1 and week 4, about 5 minutes each).</li>
+    <li>Report at least 1 bug or idea, or say "nothing found" in the final survey.</li>
+  </ol>
+  <ul>
+    <li>Open to the first 100 qualifying testers.</li>
+    <li>Personal and not transferable. One account per person or business.</li>
+    <li>We never ask for card details. You won't be charged for Pro features that exist at launch or are added later.</li>
+    <li>The beta is on iPhone (TestFlight) for now. Android users join the launch list.</li>
+  </ul>
+</main>
+
+<footer class="site"><div class="wrap">
+  <span>&copy; 2026 The Invoicing Shed</span>
+  <nav aria-label="Footer"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="delete-account.html">Delete account</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></nav>
+</div></footer>
+</body>
+</html>
