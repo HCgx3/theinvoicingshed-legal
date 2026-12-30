@@ -8,9 +8,6 @@
   var form = document.getElementById('join');
   var problem = document.getElementById('problem');
   var send = document.getElementById('send');
-  var beta = document.getElementById('wants_beta');
-  var betaRow = document.getElementById('beta-row');
-  var betaMore = document.getElementById('beta-more');
 
   // Which post or channel sent them, e.g. /join?src=ig. Kept short and plain.
   var src = (new URLSearchParams(location.search).get('src') || '').toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 40);
@@ -20,27 +17,15 @@
     var picked = form.querySelector('input[name="phone"]:checked');
     return picked ? picked.value : '';
   }
-  function updateBeta() {
-    var android = phone() === 'android';
-    betaRow.hidden = android;
-    if (android) beta.checked = false;
-    betaMore.hidden = !beta.checked;
-  }
   function fail(text) {
     problem.textContent = text;
     problem.hidden = false;
     send.disabled = false;
   }
-  function done(isTester) {
+  function done() {
     form.hidden = true;
-    document.getElementById('done-text').textContent = isTester
-      ? "Thanks! We'll email your install link when the beta opens."
-      : "Thanks! We'll email you when the app is out.";
     document.getElementById('done').hidden = false;
   }
-
-  form.addEventListener('change', updateBeta);
-  updateBeta();
 
   form.addEventListener('submit', function (event) {
     event.preventDefault();
@@ -51,16 +36,12 @@
     if (!phone()) return fail('Please choose iPhone or Android.');
     if (!document.getElementById('consent').checked) return fail('Please tick the box so we can email you.');
 
-    var isTester = beta.checked;
     var row = {
       name: value('name'),
       email: email,
       business: value('business') || null,
       trade: value('trade') || null,
       phone: phone(),
-      wants_beta: isTester,
-      invoicing_now: isTester ? value('invoicing_now') || null : null,
-      invoices_per_month: isTester ? value('invoices_per_month') || null : null,
       source: src || null,
       consent: true
     };
@@ -71,7 +52,7 @@
       body: JSON.stringify(row)
     }).then(function (res) {
       // 409 means this email is already on the list, which is fine.
-      if (res.ok || res.status === 409) return done(isTester);
+      if (res.ok || res.status === 409) return done();
       fail('Sorry, that did not go through. Please try again, or email theinvoicingshed@gmail.com.');
     }).catch(function () {
       fail('No connection. Please check your signal and try again.');
