@@ -24,7 +24,7 @@ Shared look lives in `style.css` (home page extras in `home.css`). The design fo
 
 ## App Store launch
 
-The home page shows a yellow "Coming soon" sign. When the app is live on the App Store, open `index.html`, change `<body>` to `<body class="live">` and commit. The green "Out now" sign with the App Store button then shows instead. The button links to `https://apps.apple.com/gb/app/id6839769887` (the app's Apple ID from App Store Connect).
+The app is live, so `index.html` uses `<body class="live">`. That shows the green "Out now" sign with the App Store button, linking to `https://apps.apple.com/gb/app/id6839769887`. Change it back to `<body>` to show the yellow "Coming soon" sign instead.
 
 ## Cloudflare Pages setup
 
